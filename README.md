@@ -87,6 +87,6 @@ TDF-Abaqus-Simulation/
 
 3. To sweep blank diameters, edit the `Blank` part radius in the `.cae` (or scale node coordinates in the `.inp`) and re-run for diameters of 80, 85, 90, 95, 100, 105 mm. The largest diameter that reaches step time = 1.0 defines the LDR.
 
-## Author
+## About Me
 
 **Sagar Chandan** — Mechanical Engineering, IIT Kharagpur
