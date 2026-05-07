@@ -1,0 +1,63 @@
+# ===================================================================
+# Abaqus auto-generated and large output files
+# ===================================================================
+# Output database — typically >100 MB, exceeds GitHub limits
+*.odb
+*.odb_f
+
+# Solver intermediate / scratch files (regenerated on each run)
+*.prt
+*.sim
+*.com
+*.lck
+*.ipm
+*.mdl
+*.pmg
+*.stt
+*.dmp
+*.023
+*.abq
+*.pac
+*.sel
+*.fct
+*.res
+*.par
+
+# Solver messages — verbose, regenerated each run
+*.msg
+*.log
+
+# Abaqus/CAE replay files (GUI session recordings)
+abaqus.rpy
+abaqus.rpy.*
+*.rec
+fort.*
+
+# Old backup CAE files
+*.cae.bak
+*.cae~
+
+# ===================================================================
+# Python
+# ===================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===================================================================
+# Editors / IDEs
+# ===================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===================================================================
+# Operating system
+# ===================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
