@@ -1,4 +1,4 @@
-# Conical Tractrix Die Forming — FE Simulation
+# Tractrix Die Forming — FE Simulation
 
 Finite-element simulation of **conical tractrix die forming** of a 1 mm Aluminium killed steel sheet, performed in **Abaqus/Standard 2021** as part of the *Numerical Modelling of Manufacturing Processes* course at IIT Kharagpur. The objective is to estimate the **Limiting Draw Ratio (LDR)** for the geometry and size the hydraulic press capacity needed for the operation.
 
